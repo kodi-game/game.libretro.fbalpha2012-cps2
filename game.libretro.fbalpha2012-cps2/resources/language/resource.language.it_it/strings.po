@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.fbalpha2012-cps2\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-06-03 19:50i\n"
-"PO-Revision-Date: 2026-12-07 00:29+0000\n"
+"PO-Revision-Date: 2026-12-07 11:09+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-fbalpha2012-cps2/it_it/>\n"
 "Language: it_it\n"
@@ -47,7 +47,7 @@ msgstr "Ruota Giochi Allineati Verticalmente (Riavvio Richiesto)"
 
 msgctxt "#30006"
 msgid "Audio Filter"
-msgstr "Filtro Audio"
+msgstr "Filtro audio"
 
 msgctxt "#30007"
 msgid "Audio Filter Level (%)"
@@ -55,11 +55,11 @@ msgstr "Livello Filtro Audio (%)"
 
 msgctxt "#30008"
 msgid "Frameskip"
-msgstr "Salta fotogramma"
+msgstr "Salto fotogrammi"
 
 msgctxt "#30009"
 msgid "Frameskip Threshold (%)"
-msgstr "Soglia salto fotogrammi (%)"
+msgstr "Soglia di salto fotogrammi (%)"
 
 msgctxt "#30010"
 msgid "Enables overclocking of the emulated CPU. Can reduce slowdown, but may cause glitches."
@@ -75,11 +75,11 @@ msgstr "Imposta mappatura controller predefinita."
 
 msgctxt "#30013"
 msgid "Gamepad"
-msgstr ""
+msgstr "Gamepad"
 
 msgctxt "#30014"
 msgid "Arcade"
-msgstr ""
+msgstr "Arcade"
 
 msgctxt "#30015"
 msgid "Selects the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
@@ -99,11 +99,11 @@ msgstr "Specifica la frequenza di cut-off del filtro audio passa-basso. Un valor
 
 msgctxt "#30019"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i quadri quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Frameskip Threshold (%)'."
+msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i fotogrammi quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Soglia di salto fotogrammi (%)'."
 
 msgctxt "#30020"
 msgid "Auto"
-msgstr "Automatico"
+msgstr "Auto"
 
 msgctxt "#30021"
 msgid "Manual"
@@ -111,7 +111,7 @@ msgstr "Manuale"
 
 msgctxt "#30022"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr "Quando 'Salta fotogramma\" è impostato a 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i quadri verranno saltati. Valori più elevati riducono il rischio di rompere causando un calo più frequente dei fotogrammi."
+msgstr "Quando 'Salto fotogrammi' è impostato su 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i fotogrammi verranno saltati. Valori più alti riducono il rischio di crepitii, ma causano un salto più frequente dei fotogrammi."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
